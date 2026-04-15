@@ -14,7 +14,6 @@ The analysis includes:
 - `data/` – processed datasets  
 - `scripts/` – R scripts for analysis and plotting  
 - `results/` – statistical outputs  
-- `figures/` – generated figures  
 
 ---
 
@@ -24,12 +23,6 @@ The analysis includes:
 - 🧠 Principal component analysis (PCA) for multivariate behavioral structure  
 
 ---
-
-## ▶️ Usage
-Run the scripts in the `scripts/` folder to reproduce all analyses and figures.
-
----
-
 ## ⚙️ Requirements
 R and the following packages:
 - dplyr  
