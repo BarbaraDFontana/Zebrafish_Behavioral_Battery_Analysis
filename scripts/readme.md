@@ -1,10 +1,9 @@
-# Results
+# Scripts
 
-This folder contains output files generated from statistical analyses.
+This folder contains R scripts used for statistical analyses and figure generation.
 
-Includes:
-- ANOVA results
-- Mixed-effects model outputs
-- PCA summaries (variance, loadings, contributions)
+Scripts include:
+- Statistical analysis (ANOVA, mixed-effects models, PCA)
+- Visualization and figure production
 
-These files correspond to the analyses reported in the manuscript.
+Run scripts to reproduce results and figures from the study.
