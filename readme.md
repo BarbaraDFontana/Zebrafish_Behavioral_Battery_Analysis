@@ -1,4 +1,4 @@
-# 🐟 Test Order Effects in Zebrafish Behavioral Batteries 🧠
+# 🐟 Test Order Effects in Zebrafish Behavioral Batteries 
 
 ## 🔍 Overview
 This repository contains data summaries, statistical analyses, and plotting scripts used to evaluate the effects of test order in zebrafish behavioral assays.
